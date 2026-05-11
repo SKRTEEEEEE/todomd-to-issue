@@ -12,7 +12,7 @@ export class CoreInputs implements Inputs {
   }
 
   get labels(): string {
-    return getInput("labels") || "automated,agente666";
+    return getInput("labels") || "automated,agent666";
   }
 
   get deleteTodoAfter(): boolean {
